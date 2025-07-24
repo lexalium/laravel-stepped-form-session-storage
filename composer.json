@@ -1,0 +1,69 @@
+{
+    "name": "lexal/laravel-stepped-form-session-storage",
+    "description": "Laravel Stepped form Session storage",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Alex Lex",
+            "email": "allapkov@gmail.com"
+        }
+    ],
+    "keywords": [
+        "laravel",
+        "stepped-form",
+        "stepped-form storage",
+        "session storage",
+        "multi-step form storage"
+    ],
+    "require": {
+        "php": ">=8.2",
+        "illuminate/contracts": "^11.0 || ^12.0",
+        "illuminate/session": "^11.0 || ^12.0",
+        "lexal/stepped-form": "^4.0"
+    },
+    "require-dev": {
+        "dealerdirect/phpcodesniffer-composer-installer": "^1.0.0",
+        "illuminate/container": "^11.0 || ^12.0",
+        "infection/infection": "^0.30.1",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5",
+        "roave/security-advisories": "dev-latest",
+        "webimpress/coding-standard": "^1.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Lexal\\LaravelSteppedFormSessionStorage\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Lexal\\LaravelSteppedFormSessionStorage\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "dealerdirect/phpcodesniffer-composer-installer": true,
+            "infection/extension-installer": true
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Lexal\\LaravelSteppedFormSessionStorage\\ServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "phpunit": "XDEBUG_MODE=coverage phpunit --coverage-text",
+        "phpstan": "phpstan",
+        "phpcs": "phpcs",
+        "infection": "infection -j4 --only-covered --show-mutations",
+        "tests": [
+            "@phpcs",
+            "@phpstan",
+            "@phpunit",
+            "@infection"
+        ]
+    }
+}
