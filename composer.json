@@ -26,7 +26,7 @@
         "illuminate/container": "^11.0 || ^12.0",
         "infection/infection": "^0.30.1",
         "phpstan/phpstan": "^2.1",
-        "phpunit/phpunit": "^10.5",
+        "phpunit/phpunit": "^10.5.62",
         "roave/security-advisories": "dev-latest",
         "webimpress/coding-standard": "^1.4"
     },
